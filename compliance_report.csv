@@ -1,0 +1,7 @@
+hostname,assigned_user,status,issues
+MBP-NYC-001,alice@example.com,COMPLIANT,
+MBP-NYC-002,bob@example.com,NON-COMPLIANT,OS below minimum (macOS 14+)
+MBP-NYC-003,carol@example.com,NON-COMPLIANT,Not enrolled in MDM
+WIN-NYC-004,dave@example.com,NON-COMPLIANT,Disk not encrypted
+WIN-NYC-005,erin@example.com,NON-COMPLIANT,OS below minimum (Windows 11+); Stale: no check-in for 68 days
+MBP-NYC-006,frank@example.com,COMPLIANT,
