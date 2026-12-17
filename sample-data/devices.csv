@@ -1,1 +1,7 @@
-
+hostname,assigned_user,os,os_version,mdm_enrolled,disk_encrypted,last_check_in
+MBP-NYC-001,alice@example.com,macOS,14.6,yes,yes,2026-12-08
+MBP-NYC-002,bob@example.com,macOS,13.2,yes,yes,2026-12-05
+MBP-NYC-003,carol@example.com,macOS,14.6,no,yes,2026-12-07
+WIN-NYC-004,dave@example.com,Windows,11 23H2,yes,no,2026-12-01
+WIN-NYC-005,erin@example.com,Windows,10 22H2,yes,yes,2026-10-02
+MBP-NYC-006,frank@example.com,macOS,14.5,yes,yes,2026-11-10
