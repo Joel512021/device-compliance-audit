@@ -1,1 +1,8 @@
+hostname	assigned_user	os	os_version	mdm_enrolled	disk_encrypted	last_check_in
+MBP-NYC-001	alice@example.com	macOS	14.6	yes	yes	12/8/2026
+MBP-NYC-002	bob@example.com	macOS	13.2	yes	yes	12/5/2026
+MBP-NYC-003	carol@example.com	macOS	14.6	no	yes	12/7/2026
+WIN-NYC-004	dave@example.com	Windows	11 23H2	yes	no	12/1/2026
+WIN-NYC-005	erin@example.com	Windows	10 22H2	yes	yes	10/2/2026
+MBP-NYC-006	frank@example.com	macOS	14.5	yes	yes	11/10/2026
 
